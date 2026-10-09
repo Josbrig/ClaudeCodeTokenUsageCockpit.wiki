@@ -22,8 +22,8 @@ The first brief asked for a program that shows the token use "as live as possibl
 - Linux and macOS: the code is compiled and checked from Windows only.
 - Not tried on a Windows without development tools.
 - Not signed.
-- The check on GitHub only looks for required files; it does not build or test (changing it needs the owner's go-ahead).
+- The check on GitHub only looks for required files; it does not build or test.
 
 ## What happens next
 
-The look back at the project says what went wrong and what is to be done differently: [retrospective.md](https://github.com/Josbrig/ClaudeCodeTokenUsageCockpit/blob/main/docs/retrospective.md). The way of the project changes after this release; follow [issue 175](https://github.com/Josbrig/ClaudeCodeTokenUsageCockpit/issues/175).
+The look back at the project says what went wrong and what is to be done differently: [retrospective.md](https://github.com/Josbrig/ClaudeCodeTokenUsageCockpit/blob/main/docs/retrospective.md). The way of the project changes after this release; what is in work is on the page [Development](Development), the discussion is in [issue 175](https://github.com/Josbrig/ClaudeCodeTokenUsageCockpit/issues/175).

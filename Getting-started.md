@@ -36,3 +36,7 @@ The extension apparently does not call the status line, so no new percentages ar
 Press **Remove everything** in the detailed view. It removes the entry in the Claude Code settings (with the backup copies kept), an entry for starting with the system that an earlier version may have made, and, if you choose, the data and configuration folders. Then delete the program file.
 
 The full manual: [user-guide.md](https://github.com/Josbrig/ClaudeCodeTokenUsageCockpit/blob/main/docs/user-guide.md).
+
+## Build it yourself
+
+On Windows, `scripts\setup-dev-windows.ps1` checks and installs the tools, and `scripts\build.ps1` builds everything and asks how. Details: [development guide](https://github.com/Josbrig/ClaudeCodeTokenUsageCockpit/blob/develop/docs/development-guide.md).

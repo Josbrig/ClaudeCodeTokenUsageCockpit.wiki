@@ -1,6 +1,6 @@
 # Documents
 
-All documents live in the repository (branch `main`, version 0.1.0).
+The documents of the released version 0.1.0 are on the branch `main`. Newer documents are on `develop` and are listed on the page [Development](Development).
 
 | Document | Content |
 |---|---|

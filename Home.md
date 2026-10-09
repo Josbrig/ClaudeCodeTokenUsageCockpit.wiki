@@ -39,6 +39,7 @@ The program makes no network connection of its own in this version.
 - [Getting started](Getting-started): start it so that it shows live values.
 - [What it cannot do](What-it-cannot-do): the limits.
 - [Documents](Documents): manual, technical documentation, requirements, concept and the look back at the project.
+- [Development](Development): the state of the branch `develop` after 0.1.0: build script, test program, requirements and concept in work.
 
 ## Disclaimer and licence
 
